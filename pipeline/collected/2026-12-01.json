@@ -1,0 +1,114 @@
+{
+  "collected_at": "2026-12-01T10:16:14.624520",
+  "date": "2026-12-01",
+  "total_found": 13,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-01T10:16:13.502018+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.9814426628
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.333: v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "body": "## What's changed\n\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-30T22:30:49Z",
+      "final_score": 1544.0137242354497
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.1.4: bedrock-sdk-v1.1.4",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.1.4",
+      "body": "### Bug Fixes\n\n* **bedrock:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicBedrock['beta']`, and reading it throws an `AnthropicError`.",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-30T19:30:42Z",
+      "final_score": 1529.7187506904763
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript vertex-sdk-v1.1.4: vertex-sdk-v1.1.4",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.4",
+      "body": "### Bug Fixes\n\n* **vertex:** refuse the Admin API with a clear error\n\n  `organization` is no longer on the type of `AnthropicVertex['beta']`, and reading it throws an `AnthropicError`.",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-30T19:30:38Z",
+      "final_score": 1529.7134596851852
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.15.0: sdk-v1.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.15.0",
+      "body": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n\n\n### Chores\n\n* **api:** remove retired Claude Sonnet 4.5 models\n* **docs:** clarify which speed needs the fast mode beta header\n* **docs:** explain the compliance review policy category values",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-30T19:30:35Z",
+      "final_score": 1529.709491431217
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.15.0: v2.15.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "body": "### Features\n\n* **api:** add api_key_requester_unconfirmed error code to the Admin API\n* **api:** add error codes for cost report size limits\n* **api:** add the user_profile_cleared error code to workspace updates\n\n\n### Bug Fixes\n\n* **client:** tighten argument checks in structured output helpers\n* **credentials:** refresh after a 401 even if a hook changes the Authorization header\n\n  A 401 now also drops the cached token when `max_retries=0`, so the next call refreshes it.\n\n* **credentials:** stop processes sharing one login from refreshing each other's tokens in a loop\n\n\n### Chores\n\n* **api:",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-30T19:30:21Z",
+      "final_score": 1529.6909729126985
+    },
+    {
+      "source": "Hacker News",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "external_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "score": 508,
+      "comments": 1004,
+      "created": "2026-11-30T13:35:52+00:00",
+      "final_score": 1455.4889331434788
+    },
+    {
+      "source": "Hacker News",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "external_url": "https://cirg.org/statements/1/",
+      "score": 649,
+      "comments": 324,
+      "created": "2026-11-30T22:55:32+00:00",
+      "final_score": 1416.1725144077018
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "external_url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "score": 549,
+      "comments": 756,
+      "created": "2026-11-30T15:41:36+00:00",
+      "final_score": 1415.2917248041965
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.332: v2.1.332",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "body": "## What's changed\n\n- Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names\n- Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start\n- Added \"Always deliver\" to the prompt for held messages from other sessions\n- Added a footer line that stays while a flagged message has your session on a different model, until you pick one with `/model`\n- Added an OpenTelemetry `assistant_response` event for text Claude send",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-11-25T01:32:14Z",
+      "final_score": 872.6975866693122
+    }
+  ]
+}
