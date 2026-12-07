@@ -1,0 +1,116 @@
+{
+  "collected_at": "2026-12-07T02:56:06.995026",
+  "date": "2026-12-07",
+  "total_found": 17,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-07T02:56:05.421479+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.97398565394
+    },
+    {
+      "source": "Hacker News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "external_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 1222,
+      "comments": 816,
+      "created": "2026-12-05T17:22:31+00:00",
+      "final_score": 2607.8909625157935
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.337: v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "body": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the comput",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-04T19:25:32Z",
+      "final_score": 1335.66799605291
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.336: v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "body": "## What's changed\n\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address\n- Added rows to `/",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T20:16:11Z",
+      "final_score": 1225.402123037037
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.17.0: v2.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "body": "### Features\n\n* **api:** add the beta analytics list of projects in the new projects experience\n* **api:** add the organization_url_fetch_disabled error code\n\n\n### Bug Fixes\n\n* **client:** do not retry a dropped response body when x-should-retry is false\n\n  If the connection drops or times out while a response body is read, and the response had `x-should-retry: false`, the client now raises the error after one request instead of retrying. The error it raises is unchanged.\n\n* **client:** name the host, cause and timeout in connection error messages\n* **client:** raise APITimeoutError when a req",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T18:31:03Z",
+      "final_score": 1217.0582076931219
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.2.1: bedrock-sdk-v1.2.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.2.1",
+      "body": "### Chores\n\n* **tests:** check that an API error names the URL that the Bedrock client requested",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T18:31:02Z",
+      "final_score": 1217.056884941799
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript vertex-sdk-v1.1.5: vertex-sdk-v1.1.5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.1.5",
+      "body": "### Chores\n\n* **tests:** check that an API error names the URL that the Vertex client requested",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T18:30:59Z",
+      "final_score": 1217.0529166878307
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.17.0: sdk-v1.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.17.0",
+      "body": "### Features\n\n* **api:** add the beta analytics list of projects in the new projects experience\n* **api:** add the organization_url_fetch_disabled error code\n* **client:** throw CredentialsError when no credentials are found\n\n\n### Bug Fixes\n\n* **client:** name the host, cause and timeout in connection error messages\n* **client:** resend a request in the async context of the call that made it\n* **client:** retry when the connection drops part-way through a response\n\n  A connection that drops while a response body is read used to fail the call at once with the runtime's own error, which on Node ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T18:30:56Z",
+      "final_score": 1217.0489484338625
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.335: v2.1.335",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "body": "## What's changed\n\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named\n- Added support for cloud sessions loading the plugins and mods ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T00:17:36Z",
+      "final_score": 1130.2764616613758
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.334: v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "body": "## What's changed\n\n- Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)\n- Windows: Added `/desktop` and `claude --desktop` on Arm computers\n- Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets\n- Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages\n- Added `placement: \"full\"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mod",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-01T22:12:28Z",
+      "final_score": 1006.0595304444444
+    }
+  ]
+}
