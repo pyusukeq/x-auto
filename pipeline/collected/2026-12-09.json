@@ -1,0 +1,115 @@
+{
+  "collected_at": "2026-12-09T06:15:21.977501",
+  "date": "2026-12-09",
+  "total_found": 19,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-09T06:15:19.617836+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.960989136263
+    },
+    {
+      "source": "Hacker News",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "external_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 785,
+      "comments": 540,
+      "created": "2026-12-08T14:48:53+00:00",
+      "final_score": 1767.848301426149
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "external_url": "",
+      "score": 783,
+      "comments": 429,
+      "created": "2026-12-08T14:25:02+00:00",
+      "final_score": 1706.6794934812053
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.340: v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "body": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings\n- Gateway: Added si",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-08T22:05:51Z",
+      "final_score": 1561.149500728836
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.339: v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "body": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warn",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-07T21:23:46Z",
+      "final_score": 1443.5238393531745
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript google-cloud-sdk-v1.1.5: google-cloud-sdk-v1.1.5",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.1.5",
+      "body": "### Bug Fixes\n\n* **client:** raise APIConnectionError when a Google token request loses its connection\n\n  A request to Google for an access token used to raise google-auth-library's `GaxiosError` when its connection dropped.\n  It now raises `APIConnectionError`, with that error as its `cause`.\n  A token request that Google refuses still raises `GaxiosError`.",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-07T18:38:11Z",
+      "final_score": 1430.38230496164
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.18.0: sdk-v1.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.18.0",
+      "body": "### Features\n\n* **api:** add plugin_id to organization skills analytics\n* **api:** add policy attestations and eligibility lists to beta user profiles\n\n  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\n\n  Added: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\n\n  Removed: trust_grants and its type, external_id and external_user",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-07T18:38:07Z",
+      "final_score": 1430.3770139563494
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.18.0: v2.18.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "body": "### Features\n\n* **api:** add plugin_id to organization skills analytics\n* **api:** add policy attestations and eligibility lists to beta user profiles\n\n  The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus policy_attestations. It keeps the enrollment URL method.\n\n  Added: policy_attestations, eligibility list methods (list, retrieve, download), programs, enforcement_status, enforcement_actions and a filter on enforcement status when listing.\n\n  Removed: trust_grants and its type, external_id and external_user",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-07T18:36:26Z",
+      "final_score": 1430.2434160727512
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.337: v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "body": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the comput",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-04T19:25:32Z",
+      "final_score": 1091.2830986124338
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.336: v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "body": "## What's changed\n\n- Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console\n- Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console\n- Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address\n- Added rows to `/",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-03T20:16:11Z",
+      "final_score": 981.0172255965609
+    }
+  ]
+}
