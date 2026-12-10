@@ -1,0 +1,115 @@
+{
+  "collected_at": "2026-12-10T10:03:17.988255",
+  "date": "2026-12-10",
+  "total_found": 21,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-10T10:03:16.821830+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.98071647881
+    },
+    {
+      "source": "Hacker News",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "external_url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 1092,
+      "comments": 673,
+      "created": "2026-12-08T14:48:53+00:00",
+      "final_score": 2239.438215724722
+    },
+    {
+      "source": "Hacker News",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "external_url": "https://twitter.com/i/trending/2130681329087906197",
+      "score": 977,
+      "comments": 534,
+      "created": "2026-12-09T18:43:50+00:00",
+      "final_score": 2131.8810772402812
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.341: v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "body": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T20:25:55Z",
+      "final_score": 1535.128322468254
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript google-cloud-sdk-v1.2.0: google-cloud-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
+      "body": "### Features\n\n* support importing package.json from each package\n\n\n### Bug Fixes\n\n* **google-cloud:** send compliance routes to the organization endpoint",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:45Z",
+      "final_score": 1527.4960473359788
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript foundry-sdk-v1.2.0: foundry-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.0",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:38Z",
+      "final_score": 1527.4867880767197
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.3.0: bedrock-sdk-v1.3.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.0",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:34Z",
+      "final_score": 1527.4814970714285
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript vertex-sdk-v1.2.0: vertex-sdk-v1.2.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
+      "body": "### Features\n\n* support importing package.json from each package",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:29Z",
+      "final_score": 1527.4748833148149
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.19.0: sdk-v1.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
+      "body": "### Features\n\n* **api:** add async tools and Managed Agents custom tool policies\n\n  Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.\n\n* **api:** add Claude Tag Bundle repositories and plugins endpoints\n* **api:** add compliance_api_in_use error for compliance settings updates\n* **api:** add Connectors, Connector Requests and Connector Request Blocks to the Admin API\n* **api:** add cryptanalysis refusal category\n* **api:** add error codes for JSON value",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:25Z",
+      "final_score": 1527.4695923095237
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.19.0: v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "body": "### Features\n\n* **api:** add async tools and Managed Agents custom tool policies\n\n  Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed Agents gains `async_tools` on sessions and deployments, and `permission_policy` on custom tools.\n\n* **api:** add Claude Tag Bundle repositories and plugins endpoints\n* **api:** add compliance_api_in_use error for compliance settings updates\n* **api:** add Connectors, Connector Requests and Connector Request Blocks to the Admin API\n* **api:** add cryptanalysis refusal category\n* **api:** add error codes for JSON value",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-09T18:49:16Z",
+      "final_score": 1527.4576875476191
+    }
+  ]
+}
