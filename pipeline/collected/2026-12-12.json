@@ -1,0 +1,58 @@
+{
+  "collected_at": "2026-12-12T11:34:14.977023",
+  "date": "2026-12-12",
+  "total_found": 5,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-12T11:34:14.793272+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.996962704554
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "external_url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 457,
+      "comments": 316,
+      "created": "2026-12-11T16:36:22+00:00",
+      "final_score": 1020.4114575353804
+    },
+    {
+      "source": "Hacker News",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "external_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 423,
+      "comments": 191,
+      "created": "2026-12-11T21:12:51+00:00",
+      "final_score": 905.3519803818155
+    },
+    {
+      "source": "Hacker News",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "external_url": "",
+      "score": 16,
+      "comments": 1,
+      "created": "2026-12-12T10:19:00+00:00",
+      "final_score": 32.380556164391535
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "external_url": "https://rdui.app",
+      "score": 16,
+      "comments": 2,
+      "created": "2026-12-12T03:38:42+00:00",
+      "final_score": 32.24515933899471
+    }
+  ]
+}
