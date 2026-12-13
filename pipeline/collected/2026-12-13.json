@@ -1,0 +1,28 @@
+{
+  "collected_at": "2026-12-13T09:20:13.219739",
+  "date": "2026-12-13",
+  "total_found": 2,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-13T09:20:13.178628+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.999320702856
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "external_url": "",
+      "score": 99,
+      "comments": 132,
+      "created": "2026-12-11T22:04:24+00:00",
+      "final_score": 243.21962177267855
+    }
+  ]
+}
