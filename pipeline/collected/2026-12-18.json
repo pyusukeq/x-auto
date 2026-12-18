@@ -1,0 +1,117 @@
+{
+  "collected_at": "2026-12-18T01:03:40.815190",
+  "date": "2026-12-18",
+  "total_found": 17,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-18T01:03:39.414243+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.976839303734
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.352: v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "body": "## What's changed\n\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such a",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-17T18:35:15Z",
+      "final_score": 1569.1722021931216
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.351: v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "body": "## What's changed\n\n- Bug fixes and reliability improvements\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T23:15:14Z",
+      "final_score": 1477.1073873783068
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.350: v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "body": "## What's changed\n\n- Bug fixes and reliability improvements\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T19:45:09Z",
+      "final_score": 1460.4341069550264
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.349: v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "body": "## What's changed\n\n- Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues\n- Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`\n- Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call\n- Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T18:15:07Z",
+      "final_score": 1453.2886043095239
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript google-cloud-sdk-v1.2.2: google-cloud-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+      "body": "### Chores\n\n* **internal:** generate the clients for other platforms\n* **internal:** remove unused dev dependencies",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T16:44:10Z",
+      "final_score": 1446.07035034127
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript foundry-sdk-v1.2.2: foundry-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
+      "body": "### Chores\n\n* **internal:** generate the clients for other platforms\n* **internal:** remove unused dev dependencies",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T16:44:02Z",
+      "final_score": 1446.0597683306878
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.4.0: bedrock-sdk-v1.4.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
+      "body": "### Features\n\n* **bedrock:** support token counting on the Bedrock client\n\n\n### Bug Fixes\n\n* **bedrock:** reuse temporary AWS credentials across requests\n\n  `AnthropicBedrock` and `AnthropicBedrockMantle` looked up AWS credentials again for every request, which meant a call to STS, SSO, the container or instance metadata endpoint, or `credential_process` each time. Credentials from the default chain that have an expiry are now kept on the client until five minutes before they expire, and shared with `withOptions()` copies that use the same profile. They are also dropped after a 401 or 403 resp",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T16:43:59Z",
+      "final_score": 1446.0558000767196
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript vertex-sdk-v1.2.2: vertex-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+      "body": "### Chores\n\n* **internal:** remove unused dev dependencies",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T16:43:55Z",
+      "final_score": 1446.0505090714285
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.22.0: sdk-v1.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+      "body": "### Features\n\n* **api:** add IAM user and root user caller types for Amazon Bedrock\n* **api:** add plugin IDs to organization plugin analytics\n* **api:** add support for telemetry destinations outside beta\n* **api:** remove deprecated fields from beta telemetry destinations\n\n  The beta telemetry destinations resource no longer sends a beta value by default and has the same fields as the generally available API.\n\n  Read `last_error`, `last_error_at` and `last_success_at` under `delivery_health.traces` instead of directly under `delivery_health`. The API's response to a delete has `telemetry_des",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-16T16:43:51Z",
+      "final_score": 1446.0452180661375
+    }
+  ]
+}
