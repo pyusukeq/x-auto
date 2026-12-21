@@ -1,0 +1,112 @@
+{
+  "collected_at": "2026-12-21T00:49:48.211002",
+  "date": "2026-12-21",
+  "total_found": 20,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-21T00:49:47.180803+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.98296878332
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "external_url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2851,
+      "comments": 938,
+      "created": "2026-12-19T14:06:24+00:00",
+      "final_score": 5581.735771445347
+    },
+    {
+      "source": "Hacker News",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "external_url": "https://github.com/the-shop/mitnc",
+      "score": 2079,
+      "comments": 504,
+      "created": "2026-12-19T16:14:51+00:00",
+      "final_score": 4006.790837345625
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "external_url": "",
+      "score": 1826,
+      "comments": 542,
+      "created": "2026-12-19T18:29:30+00:00",
+      "final_score": 3593.250573409385
+    },
+    {
+      "source": "Hacker News",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "external_url": "https://github.com/LEXUGE/robotic",
+      "score": 1379,
+      "comments": 595,
+      "created": "2026-12-20T12:37:23+00:00",
+      "final_score": 2955.3008500238657
+    },
+    {
+      "source": "Hacker News",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "external_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 958,
+      "comments": 432,
+      "created": "2026-12-19T22:47:07+00:00",
+      "final_score": 1983.4827379399273
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.353: v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "body": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-18T20:34:55Z",
+      "final_score": 1351.199456410053
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.23.0: sdk-v1.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add each user's tagged request count to the analytics users report\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-18T18:43:18Z",
+      "final_score": 1342.3409908015874
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.23.0: v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add each user's tagged request count to the analytics users report\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-18T18:43:12Z",
+      "final_score": 1342.3330542936508
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.352: v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "body": "## What's changed\n\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such a",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-17T18:35:15Z",
+      "final_score": 1227.4163876269843
+    }
+  ]
+}
