@@ -1,0 +1,115 @@
+{
+  "collected_at": "2026-12-22T02:56:21.016403",
+  "date": "2026-12-22",
+  "total_found": 22,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-22T02:56:20.036920+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.983807191533
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "external_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1016,
+      "comments": 1178,
+      "created": "2026-12-21T19:36:02+00:00",
+      "final_score": 2576.618848179987
+    },
+    {
+      "source": "Hacker News",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "external_url": "https://simmsreeve.com/blog/lucky/",
+      "score": 867,
+      "comments": 455,
+      "created": "2026-12-21T14:47:45+00:00",
+      "final_score": 1898.8317027393305
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.354: v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "body": "## What's changed\n\n- Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\n- Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\n- Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus-5-5`\n- Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-21T19:35:06Z",
+      "final_score": 1564.9801370912699
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript aws-sdk-v1.2.3: aws-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
+      "body": "### Chores\n\n* **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-21T19:31:54Z",
+      "final_score": 1564.7261688373017
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.4.1: bedrock-sdk-v1.4.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
+      "body": "### Chores\n\n* **internal:** share the AWS sign-in code between the AWS and Bedrock clients",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-21T19:31:50Z",
+      "final_score": 1564.7208778320105
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.24.0: sdk-v1.24.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+      "body": "### Features\n\n* **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\n* **api:** add resource-named ID fields to more delete responses and deprecate `id`\n* **api:** add support for Academy enrollments\n* **api:** add the cmek_not_approved error code to message creation\n* **api:** remove the endpoint that deletes Admin API keys\n\n\n### Chores\n\n* **internal:** generate the reuse of temporary AWS credentials\n\n\n### Documentation\n\n* **api:** note that adjacent AI research can trigger frontier_llm refusals\n* **api:** say which credentials",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-21T19:31:46Z",
+      "final_score": 1564.7155868267196
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.24.0: v2.24.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "body": "### Features\n\n* **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta)\n* **api:** add resource-named ID fields to more delete responses and deprecate `id`\n* **api:** add support for Academy enrollments\n* **api:** add the cmek_not_approved error code to message creation\n* **api:** remove the endpoint that deletes Admin API keys\n* **client:** accept `webhook_key` on the Google Cloud client\n\n\n### Chores\n\n* **internal:** check every resource that the Vertex and Bedrock Mantle clients lack\n\n\n### Documentation\n\n* **api:** note that adja",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-21T19:31:37Z",
+      "final_score": 1564.7036820648148
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.353: v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "body": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-18T20:34:55Z",
+      "final_score": 1226.8703487314815
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.23.0: sdk-v1.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add each user's tagged request count to the analytics users report\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add ",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-18T18:43:18Z",
+      "final_score": 1218.0118831230159
+    }
+  ]
+}
