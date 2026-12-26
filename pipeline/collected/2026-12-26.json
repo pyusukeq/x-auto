@@ -1,0 +1,116 @@
+{
+  "collected_at": "2026-12-26T01:54:23.493106",
+  "date": "2026-12-26",
+  "total_found": 19,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-26T01:54:21.632520+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.969240510116
+    },
+    {
+      "source": "Hacker News",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "external_url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 1387,
+      "comments": 191,
+      "created": "2026-12-21T14:59:51+00:00",
+      "final_score": 1986.8641735342594
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.358: v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "body": "## What's changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-24T03:55:01Z",
+      "final_score": 1381.0019933333333
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.357: v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "body": "## What's changed\n\n- Bug fixes and reliability improvements\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-23T03:05:04Z",
+      "final_score": 1262.7519933333333
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.356: v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "body": "## What's changed\n\n- Bug fixes and reliability improvements\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:45:18Z",
+      "final_score": 1223.087972169312
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript foundry-sdk-v1.2.3: foundry-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "body": "### Bug Fixes\n\n* **client:** hide the methods that a cloud platform lacks from its client\n\n\n### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:33:13Z",
+      "final_score": 1222.1289774603174
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript bedrock-sdk-v1.4.2: bedrock-sdk-v1.4.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "body": "### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:33:13Z",
+      "final_score": 1222.1289774603174
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript vertex-sdk-v1.2.3: vertex-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "body": "### Bug Fixes\n\n* **vertex:** don't repeat the version in the URL of a raw request\n\n\n### Chores\n\n* **internal:** only remove a repeated version from the URL of raw requests on Vertex\n\n\n### Documentation\n\n* use Claude Sonnet 5.6 in examples",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:33:12Z",
+      "final_score": 1222.127654708995
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-typescript",
+      "title": "【リリース】anthropic-sdk-typescript sdk-v1.25.0: sdk-v1.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "body": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types\n* **api:** add support for Claude Tag Bundle credentials and domains\n* **api:** add support for creating and renaming Claude Tag Bundles\n* **api:** add support for resumption and server timeouts\n\n  Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add betaAutoRe",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:33:12Z",
+      "final_score": 1222.127654708995
+    },
+    {
+      "source": "GitHub anthropics/anthropic-sdk-python",
+      "title": "【リリース】anthropic-sdk-python v2.25.0: v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "external_url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "body": "### Features\n\n* **api:** add schema_enforcement_failed to the beta stop_details types\n* **api:** add support for Claude Tag Bundle credentials and domains\n* **api:** add support for creating and renaming Claude Tag Bundles\n* **api:** add support for resumption and server timeouts\n\n  Send the `resumption-2026-10-08` beta and enable `resumption` to continue a response that stopped at a limit. `server_timeout_minutes` sets how long the server works on a request. In the beta types, `stop_details` is now a union, so check its type before reading a refusal's fields.\n\n* **middleware:** add BetaAutoRe",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-22T18:33:11Z",
+      "final_score": 1222.126331957672
+    }
+  ]
+}
