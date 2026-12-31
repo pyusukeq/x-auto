@@ -1,0 +1,89 @@
+{
+  "collected_at": "2026-12-31T02:00:35.331644",
+  "date": "2026-12-31",
+  "total_found": 8,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2026-12-31T02:00:33.717798+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.973319186203
+    },
+    {
+      "source": "Hacker News",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "external_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 453,
+      "comments": 388,
+      "created": "2026-12-30T18:09:34+00:00",
+      "final_score": 1078.8320383240823
+    },
+    {
+      "source": "GitHub anthropics/claude-code",
+      "title": "【リリース】claude-code v2.1.358: v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "body": "## What's changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing\n",
+      "score": 800,
+      "comments": 0,
+      "created": "2026-12-24T03:55:01Z",
+      "final_score": 809.0815719378305
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "external_url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "score": 56,
+      "comments": 27,
+      "created": "2026-12-30T19:16:35+00:00",
+      "final_score": 123.25552485046296
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "external_url": "",
+      "score": 38,
+      "comments": 40,
+      "created": "2026-12-30T15:07:32+00:00",
+      "final_score": 93.53808432313161
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "external_url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 20,
+      "comments": 0,
+      "created": "2026-12-31T01:14:32+00:00",
+      "final_score": 39.90861998627645
+    },
+    {
+      "source": "Hacker News",
+      "title": "Developers are leaving the Anthropic ecosystem in droves",
+      "url": "https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves",
+      "external_url": "https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves",
+      "score": 14,
+      "comments": 2,
+      "created": "2026-12-30T23:51:46+00:00",
+      "final_score": 28.821080286689817
+    },
+    {
+      "source": "Hacker News",
+      "title": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+      "url": "https://news.ycombinator.com/item?id=51126369",
+      "external_url": "",
+      "score": 5,
+      "comments": 0,
+      "created": "2026-12-30T23:50:58+00:00",
+      "final_score": 9.935703276992394
+    }
+  ]
+}
