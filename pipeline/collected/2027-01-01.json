@@ -1,0 +1,78 @@
+{
+  "collected_at": "2027-01-01T02:18:21.928867",
+  "date": "2027-01-01",
+  "total_found": 7,
+  "top_stories": [
+    {
+      "source": "Anthropic公式",
+      "title": "[公式] anthropic.com/news を確認してください",
+      "url": "https://www.anthropic.com/news",
+      "external_url": "https://www.anthropic.com/news",
+      "score": 9999,
+      "comments": 0,
+      "created": "2027-01-01T02:18:20.904541+00:00",
+      "note": "公式ページは手動確認推奨。新着記事があれば優先して取り上げてください。",
+      "final_score": 19997.983065615565
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "external_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 672,
+      "comments": 534,
+      "created": "2026-12-31T16:22:24+00:00",
+      "final_score": 1571.268967961111
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "external_url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "score": 343,
+      "comments": 135,
+      "created": "2026-12-31T21:12:35+00:00",
+      "final_score": 743.0949130449653
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "external_url": "",
+      "score": 276,
+      "comments": 182,
+      "created": "2026-12-31T22:33:02+00:00",
+      "final_score": 636.83019120625
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "external_url": "",
+      "score": 147,
+      "comments": 99,
+      "created": "2026-12-31T22:05:00+00:00",
+      "final_score": 339.8050867414931
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "external_url": "",
+      "score": 69,
+      "comments": 81,
+      "created": "2026-12-31T23:58:38+00:00",
+      "final_score": 177.5435001825149
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "external_url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "score": 30,
+      "comments": 10,
+      "created": "2026-12-31T22:05:00+00:00",
+      "final_score": 64.24593606969246
+    }
+  ]
+}
